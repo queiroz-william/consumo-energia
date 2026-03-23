@@ -4,7 +4,7 @@ Este projeto em Python ajuda usuários a estimar quanto um aparelho gasta de ene
 O sistema solicita informações como o tipo de aparelho, sua potência em watts e o tempo médio de uso diário.  
 A partir desses dados, calcula o consumo mensal em **kWh/mês** e também estima o custo, considerando um valor fixo de **R$ 0,75 por kWh**.
 
-🐍 Linguagem utilizaada
+🐍 Linguagem utilizada
 
 Python
 
